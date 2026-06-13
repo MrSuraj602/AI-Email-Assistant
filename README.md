@@ -7,6 +7,18 @@ AI Email Assistant is a full-stack application that helps users generate profess
 The extension reads the content of the received email and, upon clicking the **Generate Reply** button, sends the email content to the backend AI service. The AI-generated response is then automatically inserted into Gmail's reply box, allowing the user to review and send it instantly.
 
 ---
+# AI Email Assistant
+
+## Screenshots
+
+### Web Application Interface
+
+<img width="1301" height="936" alt="image" src="https://github.com/user-attachments/assets/aea9ecb4-8b96-48f1-8199-22720334bb84" />
+
+### Gmail Extension Integration
+
+<img width="1895" height="956" alt="image" src="https://github.com/user-attachments/assets/1833615b-9927-4dc7-b617-8eadf7ceb97d" />
+
 
 ## Features
 
